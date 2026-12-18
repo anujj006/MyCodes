@@ -14,7 +14,6 @@ public class Solution {
 
             map[nums[i]] = i;
         }
-
         return new int[] { -1, -1 };
     }
 }
